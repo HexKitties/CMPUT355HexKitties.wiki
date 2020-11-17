@@ -21,14 +21,17 @@ Visualizer or Player or Solver?
 * Final decision: focus on player/solver
 
 ## Work distribution: 
+Main Task | member in charge
+--- | ---
+Meeting auditor(upload meeting recording to GitHub) | Jeremy Choo 
+Visualizer implementation (Pygame) | Jeremy Choo, Yuxin Liu
+Algorithm implementation | Siyuan Liu, Youwei Chen, Jiaxin Wang
 
-* Meeting auditor: Jeremy Choo (upload meeting recording to GitHub)
-* Visualizer implementation (Pygame): Jeremy Choo, Yuxin Liu
-* Algorithm implementation: Siyuan Liu, Youwei Chen, Jiaxin Wang
-
-* Register a new Github organization: Jiaxin Wang
-* Readme, Product backlog manager: Youwei Chen
-* Documentation (terminology, similar application, resources, meetings, etc): Jeremy Choo
+Github Task | member in charge
+--- | ---
+Register a new Github organization | Jiaxin Wang
+Readme, Product backlog manager | Youwei Chen
+Documentation (terminology, similar application, resources, meetings, etc) | Jeremy Choo
 
 ## Next meeting time:
 Saturday 10:00pm
