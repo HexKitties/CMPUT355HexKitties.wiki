@@ -31,4 +31,4 @@ stuck in the program for 10 secs (loading...)
 2. user gets to choose Monte Carlo thinking time
 
 ## Next meeting time:
-Sunday, Nov 22: 
+Sunday, Nov 22: 10:00 pm
