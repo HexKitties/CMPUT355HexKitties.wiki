@@ -16,6 +16,7 @@
 > * test algo's performance (currently is using 10 seconds for Monte Carlo search, and the choices made are satisfying so far)
 > * starting player changed for the next game (default starting player should always be red)
 > * player mode is changed back to real player mode when a game ends
+> * undo button bug in AI player mode (should undo the AI's last move too)
 
 ## Work distribution(merging with hex_v3.py): 
 Member | Tasks
