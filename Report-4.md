@@ -15,7 +15,7 @@
 > * stuck in the program when Monte Carlo is searching for the next step (probably print a loading message for better user experience)
 > * test algo's performance (currently is using 10 seconds for Monte Carlo search, and the choices made are satisfying so far)
 > * starting player changed for the next game (default starting player should always be red)
-> * player mode is changed back to real player mode when new game is started
+> * player mode is changed back to real player mode when a game ends
 
 ## Work distribution(merging with hex_v3.py): 
 Member | Tasks
