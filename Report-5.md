@@ -1,12 +1,13 @@
-fifth meeting:
+# Fifth meeting
 
-Meeting Schedule:
+## Meeting Schedule:
 Date: Nov 22 2020
 Start Time: 10:00 pm
-End Time: 11:00 pm
+End Time: 12:00 pm
 Attendants: Everyone
 
-What We Discussed:
+
+## What We Discussed:
 
 Rearrange files:
  	src: all python files
@@ -24,19 +25,7 @@ Program bugs:
 
 Jumping steps (optimization?)
 
-Work distribution(merging with hex_v3.py): 
-
-
-
-
-
-
-
-
-
-
-
-
+## what to to next
 What to do next:
 Documentation: 	
 add comments, function header, 
@@ -73,6 +62,11 @@ markers, include a link to a video — one per group — that shows your project
 
 7. Include data that measures the performance of your project: if it’s a player, compete it with some other player, or a random player.(Trained hours) If it’s a solver, describe what problems it can solve, and what it can’t. If it’s a tutor or visualizer, find some people to try it out and give you feedback.
 
+
+
+## Work distribution(merging with hex_v3.py): 
+Member | Tasks
+--- | ---
 Youwei Chen: Winning path, asking feedback(where to improve),   Readme, Report 1,2,4,5
 	FeedBack: Group assumption: 
 Yuxin Liu: 5*5, 6*6 save dump independently, Readme
@@ -80,5 +74,7 @@ Siyuan:	performance
 Jiaxin:	comment, train
 Yao: Ai level, Menu page, Rearrange files , Which Color represents player
 
-Next Meeting:
-	Wednesday, 8:00 pm, Nov 25
+#### Later
+1. best of luck for submission
+## Next meeting time:
+Wednesday, 8:00 pm, Nov 25
