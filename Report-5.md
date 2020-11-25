@@ -45,8 +45,7 @@ Issue:
 Issue2:
 Which Color represents player
 	, 
-Prof email:
-	I was wondering if we were allowed to test performance with other groups, or how do we test performance. Or print winning probabilities good?
+
 Report:
 1. What is the name of your group? (create a name that will be unique to your group, it makes it easier
 for us to mark)
