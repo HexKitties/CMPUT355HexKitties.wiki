@@ -66,7 +66,7 @@ markers, include a link to a video — one per group — that shows your project
 ## Work distribution(merging with hex_v3.py): 
 Member | Tasks
 --- | ---
-Youwei Chen| Winning path, asking feedback(where to improve),   Readme, Report 1,2,4,5 FeedBack: Group assumption, added feature for showing beatutigul logo photo (boost beauty)
+Youwei Chen| Winning path, asking feedback(where to improve),   Readme, Report 1,2,4,5 FeedBack: Group assumption, added feature for showing beatutigul logo photo (boost beauty),  Which Color represents player
 Yuxin Liu| 5 by 5, 6 by 6 save dump independently, Readme
 Siyuan|	performance
 Jiaxin|	comment, train
