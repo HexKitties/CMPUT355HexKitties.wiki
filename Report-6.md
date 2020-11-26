@@ -3,7 +3,7 @@
 ## Meeting Schedule:
     Date: Wednesday, Nov 26, 2020
     Start Time: 8:00 pm
-    End Time: 02:00 am Nov 27, 2020
+    End Time: 2:00 am Nov 27, 2020
     Attendants: Everyone
 
 ## What we did:
