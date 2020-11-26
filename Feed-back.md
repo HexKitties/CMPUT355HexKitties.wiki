@@ -1,4 +1,4 @@
-Classmate Michael Lu:
+Mr. Lu's group comment:
 * A simple, clear interface which allows the players easy to understand. Excellent software.
 * Could add a 'how to play' menu to describe the rules of hex
 
