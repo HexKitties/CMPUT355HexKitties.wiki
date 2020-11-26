@@ -3,7 +3,7 @@
 ## Meeting Schedule(2 hour):
     Date: Nov 14 2020
     Start Time: 10:00 pm
-    End Time: 12:00 pm
+    End Time: 12:00 am Nov 15
     Attendants: Everyone
 
 ## What we did:
