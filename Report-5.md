@@ -66,11 +66,11 @@ markers, include a link to a video — one per group — that shows your project
 ## Work distribution(merging with hex_v3.py): 
 Member | Tasks
 --- | ---
-Youwei Chen| Winning path, asking feedback(where to improve),   Readme, Report 1,2,4,5 FeedBack: Group assumption, added feature for showing beautiful logo photo (boost beauty),  Which Color represents player
-Yuxin Liu| 5 by 5, 6 by 6 save dump independently, Readme
-Siyuan|	performance
-Jiaxin|	comment, train
-Yao| Ai level, Menu page, Rearrange files , Which Color represents player
+Winning path, asking feedback(where to improve),   Readme, Report 1,2,4,5 FeedBack: Group assumption, added feature for showing beautiful logo photo (boost beauty),  Which Color represents player | Youwei Chen
+5 by 5, 6 by 6 save dump independently, Readme | Yuxin Liu
+performance | Siyuan
+comment, train | Jiaxin
+Ai level, Menu page, Rearrange files , Which Color represents player | Jeremy
 
 #### Later
 1. best of luck for submission
