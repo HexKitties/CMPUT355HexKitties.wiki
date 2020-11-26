@@ -21,10 +21,10 @@
 ## Work distribution(merging with hex_v3.py): 
 Member | Tasks
 --- | ---
-Youwei | Winning message, Draw winning path (blink)
-Siyuan & Jiaxin | Optimize current Monte Carlo simulation, Performance: compete with other players (winning probability)
-Yuxin | Store new trained data in a file, Retrieve trained data
-Jeremy | fix mode changing bug, fix update display bug, fix next starting player bug
+Winning message, Draw winning path (blink) | Youwei
+Optimize current Monte Carlo simulation, Performance: compete with other players (winning probability) | Siyuan & Jiaxin
+Store new trained data in a file, Retrieve trained data | Yuxin
+fix mode changing bug, fix update display bug, fix next starting player bug | Jeremy
 
 #### Later
 1. “Dead” bug:
