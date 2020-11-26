@@ -1,11 +1,10 @@
 # Sixth meeting:
 
 ## Meeting Schedule:
-Date: Nov 26, 2020
-Start Time: 8:00 pm
-End Time: 21:30 am Nov 27, 2020
-Attendants: Everyone
-Wednesday, 8:00 pm, Nov 25
+    Date: Wednesday, Nov 26, 2020
+    Start Time: 8:00 pm
+    End Time: 21:30 am Nov 27, 2020
+    Attendants: Everyone
 
 ## What we did:
 1. Final decision for waiting time of easy and hard mode of AI player
