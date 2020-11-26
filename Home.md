@@ -12,6 +12,8 @@ Welcome to the CMPUT355HexKitties wiki!
 
 [Report 5](https://github.com/HexKitties/CMPUT355HexKitties/wiki/Report-5)
 
+[Report 6](https://github.com/HexKitties/CMPUT355HexKitties/wiki/Report-6)
+
 ## Similar Program
 1. http://webdocs.cs.ualberta.ca/~hayward/355/asn/hexviz/
 2. http://www.lutanho.net/play/hex.html
