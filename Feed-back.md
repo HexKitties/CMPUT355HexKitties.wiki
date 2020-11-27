@@ -8,7 +8,7 @@ I trust that you guys can also write a solver, Some algorithms like min-max sear
 
 * Could add a function that AI takes the first move.
 
-### Jiayuan Sun (course classmate, peer review process) : 
+### Jiayuan Sun (course classmate, Professional gamer, game developer, peer review process) : 
 **User-Friendliness:**
 The software is very user friendly. Users can simply use the terminal to start the program. All buttons are clearly labelled and responsive. When users click on buttons, the effect of buttons is clearly visualized. Users can use the “new game” button to play games repeatedly without rerun the program which is very convenient. The undo button is also very useful, especially for trainning beginner players. Another user-friendly feature is that users can use the “menu” button to return to the main menu to change the difficulty and the size of the board without rerun the program. In addition, the game support single-player mode (play with AI) and local multiplayer mode(play with another local player), which is very useful for playing with friends. If users put chess out of the board or on the edge of cells or on a cell that is not empty, the program will give users instructions and reject the action. This function is very user-friendly for the players who are not familiar with the rules of hex or the rules of the program. Lastly, the program has a resume function that can allow users to continue the unfinished game, which is also a very useful function.
 
