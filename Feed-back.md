@@ -8,6 +8,6 @@ I trust that you guys can also write a solver, Some algorithms like min-max sear
 
 * Could add a function that AI takes the first move.
 
-Daniel(friend, science student, User review process) :
+Daniel(friend, science student, User review process) : \\
 The main menu with a Kitty looks nice. There are two modes could be chosen, which is interesting. The game could be competitive and more fun with the hard mode. The only defect could be pointed out is within the hard mode the waiting time is a bit long, like half time counts as waiting. Overall, it's all good.
 
